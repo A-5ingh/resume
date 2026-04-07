@@ -1,0 +1,51 @@
+{
+  "cli_version": "0.5.3",
+  "checkpoint_id": "4b8c99ef27ae",
+  "session_id": "edc52219-4fc2-4afd-82f2-035b633f24af",
+  "strategy": "manual-commit",
+  "created_at": "2026-04-07T22:02:24.701573891Z",
+  "branch": "feature/revamp-template",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "src/components/layout/Footer.tsx",
+    "src/components/layout/Header.tsx",
+    "src/components/layout/ThemeSelector.tsx",
+    "src/components/sections/Certifications.tsx",
+    "src/components/sections/Contact.tsx",
+    "src/components/sections/Experience.tsx",
+    "src/components/sections/Hero.tsx",
+    "src/components/sections/Projects.tsx",
+    "src/components/sections/Skills.tsx",
+    "src/components/shared/GlassCard.tsx",
+    "src/components/shared/GradientText.tsx",
+    "src/styles/globalStyles.ts",
+    "src/styles/theme.ts"
+  ],
+  "agent": "Copilot CLI",
+  "model": "claude-haiku-4.5",
+  "turn_id": "df4555c8ad93",
+  "checkpoint_transcript_start": 164,
+  "transcript_lines_at_start": 164,
+  "token_usage": {
+    "input_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 33705,
+    "api_call_count": 97
+  },
+  "session_metrics": {
+    "turn_count": 3
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-04-07T22:02:23.211519915Z",
+    "agent_lines": 234,
+    "agent_removed": 188,
+    "human_added": 2091,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 2325,
+    "total_lines_changed": 2513,
+    "agent_percentage": 16.79267807401512,
+    "metric_version": 2
+  }
+}

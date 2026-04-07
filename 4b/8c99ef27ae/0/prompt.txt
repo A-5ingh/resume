@@ -1,0 +1,6 @@
+[[PLAN]] I want to create an implementation plan. Please:
+1. Analyze the codebase to understand the current state
+2. Ask clarifying questions if my request is ambiguous
+3. Create a structured plan and save it to the plan file in the session folder
+
+My request: I have everything that you need for revamp in @revamp-portfolio/ folder. Let's come up with a brief plan and then proceed. Make sure we don't break any exisitng functionality. Plus I have limited usage available for tokens to use you.
