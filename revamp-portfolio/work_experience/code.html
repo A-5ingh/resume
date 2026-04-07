@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-dim": "#0e0e0e",
+                  "outline-variant": "#484847",
+                  "surface": "#0e0e0e",
+                  "primary-fixed": "#6c9fff",
+                  "on-secondary-fixed-variant": "#2c48ac",
+                  "on-error-container": "#ffa8a3",
+                  "secondary-container": "#1f3da1",
+                  "on-tertiary-fixed-variant": "#6a1f76",
+                  "outline": "#767575",
+                  "on-secondary-fixed": "#00288d",
+                  "background": "#0e0e0e",
+                  "on-secondary-container": "#c5ceff",
+                  "surface-container": "#1a1a1a",
+                  "on-primary-fixed-variant": "#002a61",
+                  "primary": "#85adff",
+                  "on-background": "#ffffff",
+                  "primary-container": "#6c9fff",
+                  "inverse-on-surface": "#565555",
+                  "inverse-primary": "#005bc2",
+                  "primary-dim": "#0070eb",
+                  "on-surface-variant": "#adaaaa",
+                  "on-error": "#490006",
+                  "error": "#ff716c",
+                  "on-primary": "#002c65",
+                  "secondary-fixed-dim": "#b4c1ff",
+                  "on-primary-container": "#00214f",
+                  "on-tertiary": "#6b1f77",
+                  "tertiary": "#fab0ff",
+                  "secondary-dim": "#7f98ff",
+                  "tertiary-fixed-dim": "#e48fec",
+                  "on-tertiary-fixed": "#41004d",
+                  "surface-container-low": "#131313",
+                  "inverse-surface": "#fcf9f8",
+                  "secondary": "#7f98ff",
+                  "surface-container-highest": "#262626",
+                  "on-secondary": "#00185e",
+                  "on-surface": "#ffffff",
+                  "tertiary-container": "#f39cfb",
+                  "error-dim": "#d7383b",
+                  "surface-variant": "#262626",
+                  "on-primary-fixed": "#000000",
+                  "tertiary-fixed": "#f39cfb",
+                  "surface-bright": "#2c2c2c",
+                  "primary-fixed-dim": "#5191ff",
+                  "surface-tint": "#85adff",
+                  "surface-container-high": "#20201f",
+                  "surface-container-lowest": "#000000",
+                  "tertiary-dim": "#e48fec",
+                  "on-tertiary-container": "#60136d",
+                  "error-container": "#9f0519",
+                  "secondary-fixed": "#c6cfff"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Inter"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .timeline-track {
+      background: linear-gradient(to bottom, transparent, theme('colors.surface-variant') 10%, theme('colors.surface-variant') 90%, transparent);
+    }
+    .glass-header {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-md shadow-2xl shadow-black/40">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/20 shadow-lg">
+<img alt="Professional Profile Portrait" class="w-full h-full object-cover" data-alt="Close-up professional portrait of a modern digital curator in a dark studio setting with soft blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQvEPu7R0-U9kjJUooxqju0fF6HNXaCdfSe2RrqjSTIhOWVYdBLJGEMioqFkIyJUR_5qCwjGKaHLcKcu5ovHLLdf__e7druuvJv78ISmFgm8HoECRFavqM7jo4lkMAl4KOISY4HZQAMhk83v2cGYBe5F5yxPYnn-FLp9C6_XN2CqwMwblDRG_6g-Z6WTYcYxAGxKNrsm-UDWv9vEWST_e4RLMmHSFG7ejunA1n4PYRd68FvNfJW7rSvzkJ_T8FaKod0HXgmcHpBY7u"/>
+</div>
+<span class="text-xl font-bold tracking-tighter text-white font-headline">Digital Curator</span>
+</div>
+<button class="bg-gradient-to-br from-primary-dim to-primary text-on-primary-fixed px-5 py-2 rounded-xl font-medium text-sm hover:opacity-90 active:scale-95 transition-all">
+        Contact
+      </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-24 pb-32 px-6 max-w-3xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-16">
+<h1 class="text-display-lg text-5xl font-extrabold tracking-[-0.04em] mb-4 text-white">Experience</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-xl">
+        A curated timeline of professional evolution, building digital products at the intersection of design and engineering.
+      </p>
+</section>
+<!-- Experience Timeline Container -->
+<div class="relative">
+<!-- Vertical Timeline Track -->
+<div class="absolute left-4 top-0 bottom-0 w-[2px] timeline-track md:left-1/2 md:-ml-[1px]"></div>
+<div class="space-y-12">
+<!-- Experience Entry 1 -->
+<div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center">
+<div class="absolute left-4 w-4 h-4 rounded-full bg-primary ring-4 ring-surface shadow-[0_0_15px_rgba(133,173,255,0.5)] md:left-1/2 md:-ml-2 z-10"></div>
+<div class="ml-12 md:ml-0 md:w-[42%] group">
+<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 shadow-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-primary font-label text-[10px] uppercase tracking-widest block mb-1">Present</span>
+<h3 class="text-white font-bold text-xl leading-tight">Senior Product Designer</h3>
+<p class="text-on-surface-variant font-medium">Lumina Systems</p>
+</div>
+<div class="bg-surface-variant p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+</div>
+<ul class="space-y-3">
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Led the redesign of the core SaaS dashboard, resulting in a 40% increase in user engagement metrics.</p>
+</li>
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Established a multi-platform design system utilized by 15+ product teams across global offices.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="hidden md:block md:w-[42%] text-left pl-8">
+<span class="text-on-surface-variant/40 font-bold text-3xl tracking-tighter">2022</span>
+</div>
+</div>
+<!-- Experience Entry 2 -->
+<div class="relative flex flex-col md:flex-row-reverse md:justify-between items-start md:items-center">
+<div class="absolute left-4 w-4 h-4 rounded-full bg-primary-dim ring-4 ring-surface md:left-1/2 md:-ml-2 z-10"></div>
+<div class="ml-12 md:ml-0 md:w-[42%] group">
+<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 shadow-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-primary font-label text-[10px] uppercase tracking-widest block mb-1">2020 — 2022</span>
+<h3 class="text-white font-bold text-xl leading-tight">UX Engineer</h3>
+<p class="text-on-surface-variant font-medium">Vertex Creative</p>
+</div>
+<div class="bg-surface-variant p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+</div>
+<ul class="space-y-3">
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Bridged the gap between design and engineering by developing a shared React component library.</p>
+</li>
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Optimized front-end performance for high-traffic media sites, improving LCP scores by 1.2s.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="hidden md:block md:w-[42%] text-right pr-8">
+<span class="text-on-surface-variant/40 font-bold text-3xl tracking-tighter">2020</span>
+</div>
+</div>
+<!-- Experience Entry 3 -->
+<div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center">
+<div class="absolute left-4 w-4 h-4 rounded-full bg-primary-dim ring-4 ring-surface md:left-1/2 md:-ml-2 z-10"></div>
+<div class="ml-12 md:ml-0 md:w-[42%] group">
+<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 shadow-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-primary font-label text-[10px] uppercase tracking-widest block mb-1">2018 — 2020</span>
+<h3 class="text-white font-bold text-xl leading-tight">Product Designer</h3>
+<p class="text-on-surface-variant font-medium">Aura Mobile</p>
+</div>
+<div class="bg-surface-variant p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">smartphone</span>
+</div>
+</div>
+<ul class="space-y-3">
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Designed and shipped 3 award-winning mobile applications for the iOS App Store.</p>
+</li>
+<li class="flex gap-3 items-start">
+<span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0"></span>
+<p class="text-sm text-on-surface-variant leading-relaxed">Collaborated with stakeholders to define product roadmaps and user personas.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="hidden md:block md:w-[42%] text-left pl-8">
+<span class="text-on-surface-variant/40 font-bold text-3xl tracking-tighter">2018</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl bg-[#131313]/80 backdrop-blur-xl shadow-[0_-10px_30px_rgba(0,0,0,0.5)]">
+<div class="flex justify-around items-end pb-safe pt-2 px-4 w-full">
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#0070eb] to-[#85adff] text-white rounded-2xl px-5 py-2.5 mb-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">work</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest font-semibold">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">psychology</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest">Skills</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1">mail</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest">Contact</span>
+</a>
+</div>
+</nav>
+</body></html>

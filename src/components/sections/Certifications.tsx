@@ -50,7 +50,7 @@ const Certifications = () => {
 const CertificationsSection = styled.section`
   padding: 5rem 0;
   margin-bottom: 2rem;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainer};
   position: relative;
   overflow: hidden;
 
@@ -80,7 +80,7 @@ const CertificationsSection = styled.section`
 const SectionTitle = styled(motion.h2)`
   text-align: center;
   font-size: 2.5rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 3rem;
 `;
 
@@ -98,11 +98,11 @@ const CertificationsGrid = styled.div`
 `;
 
 const CertificationCard = styled.div`
-  background: ${({ theme }) => theme.background};
+  background: ${({ theme }) => theme.surface};
   border-radius: 16px;
   padding: 2rem;
-  box-shadow: 0 4px 20px ${({ theme }) => theme.shadow};
-  border: 1px solid ${({ theme }) => theme.border};
+  box-shadow: 0 4px 20px ${({ theme }) => rgba(0, 0, 0, 0.4)};
+  border: 1px solid ${({ theme }) => theme.outline};
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   cursor: pointer;
@@ -130,7 +130,7 @@ const CertificationCard = styled.div`
 
   &:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 30px ${({ theme }) => theme.shadow};
+    box-shadow: 0 8px 30px ${({ theme }) => rgba(0, 0, 0, 0.4)};
 
     &::before {
       opacity: 1;
@@ -140,7 +140,7 @@ const CertificationCard = styled.div`
 
 const CertName = styled.h3`
   font-size: 1.25rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 1rem;
   position: relative;
   display: inline-block;
@@ -181,19 +181,19 @@ const CertIssuer = styled.span`
 `;
 
 const CertDate = styled.span`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 0.9rem;
 `;
 
 const CertLink = styled.a`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   display: flex;
   align-items: center;
   justify-content: center;
   width: 40px;
   height: 40px;
-  border-radius: 50%;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  border-radius: 9999px;
+  background: ${({ theme }) => theme.surfaceContainer};
   transition: all 0.2s ease;
   /* Make sure the link is above decorative overlays and remains clickable */
   position: relative;

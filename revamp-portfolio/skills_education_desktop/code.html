@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CURATOR | Capabilities &amp; Knowledge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary": "#6b1f77",
+                "primary": "#85adff",
+                "outline": "#767575",
+                "on-background": "#ffffff",
+                "inverse-on-surface": "#565555",
+                "secondary-dim": "#7f98ff",
+                "tertiary-dim": "#e48fec",
+                "primary-container": "#6c9fff",
+                "on-error": "#490006",
+                "surface-variant": "#262626",
+                "error-container": "#9f0519",
+                "tertiary-fixed": "#f39cfb",
+                "surface-bright": "#2c2c2c",
+                "on-secondary-container": "#c5ceff",
+                "on-secondary-fixed-variant": "#2c48ac",
+                "surface-tint": "#85adff",
+                "background": "#0e0e0e",
+                "on-surface": "#ffffff",
+                "surface-container-lowest": "#000000",
+                "secondary": "#7f98ff",
+                "secondary-fixed": "#c6cfff",
+                "error-dim": "#d7383b",
+                "on-primary-container": "#00214f",
+                "surface-container-low": "#131313",
+                "primary-fixed-dim": "#5191ff",
+                "tertiary-container": "#f39cfb",
+                "tertiary": "#fab0ff",
+                "on-surface-variant": "#adaaaa",
+                "inverse-primary": "#005bc2",
+                "secondary-fixed-dim": "#b4c1ff",
+                "error": "#ff716c",
+                "on-tertiary-fixed": "#41004d",
+                "primary-fixed": "#6c9fff",
+                "on-primary": "#002c65",
+                "on-tertiary-fixed-variant": "#6a1f76",
+                "on-error-container": "#ffa8a3",
+                "secondary-container": "#1f3da1",
+                "surface-dim": "#0e0e0e",
+                "surface-container-high": "#20201f",
+                "primary-dim": "#0070eb",
+                "inverse-surface": "#fcf9f8",
+                "surface": "#0e0e0e",
+                "surface-container-highest": "#262626",
+                "on-secondary-fixed": "#00288d",
+                "on-primary-fixed": "#000000",
+                "surface-container": "#1a1a1a",
+                "on-secondary": "#00185e",
+                "tertiary-fixed-dim": "#e48fec",
+                "on-tertiary-container": "#60136d",
+                "on-primary-fixed-variant": "#002a61",
+                "outline-variant": "#484847"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(38, 38, 38, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .timeline-gradient {
+            background: linear-gradient(to bottom, transparent, #262626 15%, #262626 85%, transparent);
+        }
+        .electric-gradient {
+            background: linear-gradient(135deg, #0070eb 0%, #85adff 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation Anchor -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)] hidden md:flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-white">CURATOR</div>
+<div class="flex gap-8 items-center">
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Exhibition</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Archive</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-white font-bold border-b-2 border-[#007AFF] pb-1" href="#">Manifesto</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Process</a>
+</div>
+<button class="bg-[#0070eb] text-white px-6 py-2 rounded-full font-['Inter'] font-medium tracking-tight text-sm hover:scale-95 duration-200 ease-out transition-all">Connect</button>
+</nav>
+<!-- Side Navigation Anchor -->
+<aside class="hidden lg:flex flex-col fixed left-0 top-0 h-screen py-8 h-full w-64 border-r border-[#262626]/15 bg-[#131313] z-40">
+<div class="px-8 mb-12">
+<div class="text-xl font-bold text-white mb-1">Portfolio</div>
+<div class="text-[10px] uppercase tracking-widest text-[#adaaaa]">Liquid Professionalism</div>
+</div>
+<div class="flex flex-col flex-1">
+<a class="flex items-center gap-4 px-8 py-4 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300 font-['Inter'] uppercase tracking-[0.05em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span>Curated</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-4 bg-[#1a1a1a] text-[#007AFF] rounded-r-full transition-transform duration-300 font-['Inter'] uppercase tracking-[0.05em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-4 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300 font-['Inter'] uppercase tracking-[0.05em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+<span>Vision</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-4 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300 font-['Inter'] uppercase tracking-[0.05em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span>Method</span>
+</a>
+</div>
+<div class="px-8 mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant/15">
+<img alt="Curator Profile" class="w-full h-full object-cover" data-alt="professional portrait of a creative director in a dark studio setting with soft rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCazB26sOPCgzyyqMRhNZejnISPubw48oPCL2EtDVIIBDPVyWrXKZISwiRdn-ItEHtv0AWXeLb__MU8pvD8KoV8lk-32qMHB2KA5407qcF0WKRTeFDJgB9wWYjswT3tt8hRCFeGGmFEoD4rvUHBpS8DWWLfExXwBIr_KYT9swSnxxf0dgf-yXoLsrw2WJp5G20foDzAmjytlLES28oiZpYuNqWqWdbLyddb6IrowizEdSzhCmvM6yAnH6F6o5Dhmkai9RF11ZYkkEoH"/>
+</div>
+<div>
+<div class="text-xs font-bold text-white">Alex Rivers</div>
+<div class="text-[10px] text-on-surface-variant">Lead Architect</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-32 pb-24 px-6 md:px-12 lg:px-20 max-w-[1600px]">
+<!-- Header Section -->
+<header class="mb-20">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/30 border border-outline-variant/10 mb-6">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">Specializations</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-black tracking-tighter text-white mb-6 leading-[0.9]">
+                Capabilities &amp; <br/><span class="text-primary italic">Knowledge</span>
+</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg leading-relaxed font-light">
+                A granular mapping of technical prowess and academic foundations. 
+                Synthesizing enterprise complexity with editorial precision.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Technical Skills & Competencies -->
+<section class="lg:col-span-7 space-y-12">
+<!-- Technical Skills: Progress Bars -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h3 class="text-primary font-bold text-sm tracking-widest uppercase mb-10 flex items-center gap-3">
+<span class="material-symbols-outlined text-lg" data-icon="terminal">terminal</span>
+                        Technical Architecture
+                    </h3>
+<div class="space-y-12">
+<!-- Frontend -->
+<div>
+<div class="flex justify-between items-end mb-4">
+<div>
+<h4 class="text-xl font-bold text-white mb-1">Frontend Development</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-wider">React, TypeScript, Tailwind, Next.js</p>
+</div>
+<span class="text-primary font-black text-2xl tracking-tighter">94%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full electric-gradient rounded-full" style="width: 94%"></div>
+</div>
+</div>
+<!-- Backend -->
+<div>
+<div class="flex justify-between items-end mb-4">
+<div>
+<h4 class="text-xl font-bold text-white mb-1">Backend Infrastructure</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-wider">Node.js, PostgreSQL, GraphQL, Python</p>
+</div>
+<span class="text-primary font-black text-2xl tracking-tighter">88%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full electric-gradient rounded-full" style="width: 88%"></div>
+</div>
+</div>
+<!-- Cloud -->
+<div>
+<div class="flex justify-between items-end mb-4">
+<div>
+<h4 class="text-xl font-bold text-white mb-1">Cloud Systems</h4>
+<p class="text-xs text-on-surface-variant uppercase tracking-wider">AWS, Docker, Kubernetes, Terraform</p>
+</div>
+<span class="text-primary font-black text-2xl tracking-tighter">82%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full electric-gradient rounded-full" style="style: width: 82%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Core Competencies: Chips -->
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/10">
+<h3 class="text-primary font-bold text-sm tracking-widest uppercase mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-lg" data-icon="layers">layers</span>
+                        Core Competencies
+                    </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">Automated Testing</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">CI/CD Pipelines</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">REST &amp; GraphQL APIs</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">Systems Design</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">Agile Methodology</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">Cybersecurity</span>
+<span class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium border border-primary/10 transition-all hover:bg-primary hover:text-on-primary-fixed cursor-default">Serverless Computing</span>
+</div>
+</div>
+</section>
+<!-- Right Column: Academic History -->
+<section class="lg:col-span-5 relative">
+<div class="sticky top-32 space-y-8">
+<h3 class="text-primary font-bold text-sm tracking-widest uppercase flex items-center gap-3 px-2">
+<span class="material-symbols-outlined text-lg" data-icon="school">school</span>
+                        Academic History
+                    </h3>
+<div class="relative pl-8">
+<!-- Timeline Line -->
+<div class="absolute left-[3px] top-0 bottom-0 w-[2px] timeline-gradient"></div>
+<!-- Card 1: Stanford -->
+<div class="mb-12 relative">
+<div class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-background border-4 border-primary z-10 shadow-[0_0_15px_rgba(133,173,255,0.4)]"></div>
+<div class="bg-surface-container-highest p-8 rounded-xl group transition-all duration-500 hover:translate-x-2">
+<div class="flex justify-between items-start mb-6">
+<div class="w-14 h-14 rounded-lg bg-white/5 flex items-center justify-center p-2">
+<img alt="Stanford University Logo" class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="minimalist logo icon for a prestigious university with heraldic shield in black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtUcVsF_NCHFxup8fOSpu1IMhy3zTdT3p9pX6y9PbfbdspsM0wfHbiT8f1ZpIksLX2pQBakKglNAfNwFaMfN89Tg5r2Y9hCmFGJhm7IWtj4Z1lNbct-cVRBjG4YklqBjPWtz13LSF4UQGIgePzE2lKmOe1GMeZw3aKKqEQUBjgFNeO-JWV3uNxNiHMisPEJ1ng_19AmVYHLCGGqkKTdYplKCS9ZrMyRHI73nZiuwQmX2Iuf3VauG1RT2zNSKZVRaMgj73XTE1Btgzb"/>
+</div>
+<span class="text-[10px] font-bold text-primary px-3 py-1 rounded-full border border-primary/20 uppercase tracking-widest">2018 — 2020</span>
+</div>
+<h4 class="text-2xl font-black text-white tracking-tight mb-2">Stanford University</h4>
+<p class="text-primary font-medium text-sm mb-4">M.Sc. in Computer Science (AI Concentration)</p>
+<p class="text-on-surface-variant text-sm leading-relaxed font-light">
+                                    Research focus on Neural Networks and large-scale distributed systems. Graduated with honors. Thesis on real-time data ingestion models.
+                                </p>
+</div>
+</div>
+<!-- Card 2: UC Berkeley -->
+<div class="relative">
+<div class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-background border-4 border-primary z-10 shadow-[0_0_15px_rgba(133,173,255,0.4)]"></div>
+<div class="bg-surface-container-highest p-8 rounded-xl group transition-all duration-500 hover:translate-x-2">
+<div class="flex justify-between items-start mb-6">
+<div class="w-14 h-14 rounded-lg bg-white/5 flex items-center justify-center p-2">
+<img alt="UC Berkeley Logo" class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="minimalist academic crest logo in high contrast monochrome" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE5w2g54F8PFXFz8_JkeDVxXtrrA2ZMkRgE0KHzX5V12o1556aCcswK69Vud07m1Lj_3R5zVl_rLHOssKoMbWBmnIcsFQVTwz7ni51VfvZclLZMbkkKFgYTXHjpvqPRPLeKtX5K8x6s4kj7vx2HCjigme6wiuMVvFKcuMfc4w-EZwfmqe8HCeQOyRckBK77o7ox2CwqDX7u0689nQMORdH-dOT6T9dJkNzUK8zRV1kNaeqHtQUeWBKmcocbCXBmTHAbFyjVfIauiXH"/>
+</div>
+<span class="text-[10px] font-bold text-primary px-3 py-1 rounded-full border border-primary/20 uppercase tracking-widest">2014 — 2018</span>
+</div>
+<h4 class="text-2xl font-black text-white tracking-tight mb-2">UC Berkeley</h4>
+<p class="text-primary font-medium text-sm mb-4">B.Sc. in Electrical Engineering &amp; Computer Science</p>
+<p class="text-on-surface-variant text-sm leading-relaxed font-light">
+                                    Double major with focus on hardware-software integration. Recipient of the Engineering Excellence Scholarship for four consecutive years.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Featured Certification Banner -->
+<section class="mt-20">
+<div class="glass-panel p-1 border border-outline-variant/10 rounded-2xl overflow-hidden">
+<div class="bg-surface-container-low p-8 md:p-12 rounded-xl flex flex-col md:flex-row justify-between items-center gap-10">
+<div class="flex-1">
+<div class="text-[10px] font-black tracking-[0.2em] text-primary uppercase mb-3">Distinguished Achievement</div>
+<h2 class="text-3xl md:text-4xl font-black text-white tracking-tighter mb-4">AWS Certified Solutions Architect – Professional</h2>
+<p class="text-on-surface-variant text-base leading-relaxed max-w-xl">
+                            Validated expertise in designing distributed systems on AWS. Mastery of high-availability, cost-optimization, and multi-tier architecture.
+                        </p>
+</div>
+<div class="flex flex-col items-center justify-center text-center p-6 bg-surface-container-highest rounded-xl border border-outline-variant/20 min-w-[200px]">
+<span class="material-symbols-outlined text-5xl text-primary mb-2" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<div class="text-xs font-bold text-white uppercase tracking-widest">Validated</div>
+<div class="text-[10px] text-on-surface-variant mt-1 italic">Issued Dec 2023</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Anchor -->
+<footer class="w-full px-12 py-16 flex flex-col md:flex-row justify-between items-center gap-8 w-full border-t border-[#262626]/15 bg-[#0e0e0e]">
+<div class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa]">
+            © 2024 LIQUID PROFESSIONALISM. ALL RIGHTS RESERVED.
+        </div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-all opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-all opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-all opacity-80 hover:opacity-100" href="#">Legal</a>
+</div>
+</footer>
+</body></html>

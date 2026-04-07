@@ -82,7 +82,7 @@ const Skills = () => {
 
 const SkillsSection = styled.section`
   padding: 6rem 2rem;
-  background: ${({ theme }) => theme.background};
+  background: ${({ theme }) => theme.surface};
   position: relative;
   overflow: hidden;
 `;
@@ -91,6 +91,7 @@ const SectionTitle = styled(motion.h2)`
   text-align: center;
   font-size: 3rem;
   margin-bottom: 4rem;
+  color: ${({ theme }) => theme.onSurface};
 `;
 
 const SkillsGrid = styled.div`
@@ -103,7 +104,7 @@ const SkillsGrid = styled.div`
 
 const SkillCard = styled(GlassCard)`
   height: 100%;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainer};
 `;
 
 const CategoryHeader = styled.div`
@@ -116,9 +117,9 @@ const CategoryHeader = styled.div`
 const IconWrapper = styled.div`
   width: 48px;
   height: 48px;
-  border-radius: 12px;
-  background: ${({ theme }) => theme.primary}20;
-  color: ${({ theme }) => theme.primary};
+  border-radius: 0.5rem;
+  background: ${({ theme }) => theme.primaryContainer};
+  color: ${({ theme }) => theme.onPrimaryContainer};
   display: flex;
   align-items: center;
   justify-content: center;
@@ -126,7 +127,7 @@ const IconWrapper = styled.div`
 
 const CategoryTitle = styled.h3`
   font-size: 1.5rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   font-weight: 600;
 `;
 
@@ -137,20 +138,19 @@ const SkillsList = styled.div`
 `;
 
 const SkillItem = styled.div`
-  background: ${({ theme }) => theme.background};
-  color: ${({ theme }) => theme.textSecondary};
+  background: ${({ theme }) => theme.secondaryContainer};
+  color: ${({ theme }) => theme.onSecondaryContainer};
   padding: 0.5rem 1rem;
-  border-radius: 20px;
+  border-radius: 9999px;
   font-size: 0.9rem;
-  border: 1px solid ${({ theme }) => theme.border};
+  border: none;
   cursor: default;
   font-weight: 500;
 
   &:hover {
-    background: ${({ theme }) => theme.primary};
-    color: white;
-    border-color: ${({ theme }) => theme.primary};
-    box-shadow: 0 4px 12px ${({ theme }) => theme.primary}40;
+    background: ${({ theme }) => theme.secondary};
+    color: ${({ theme }) => theme.onSecondary};
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
   }
 `;
 

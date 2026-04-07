@@ -88,8 +88,8 @@ const BackgroundGradient = styled.div`
   right: 0;
   bottom: 0;
   background: 
-    radial-gradient(circle at 20% 30%, ${({ theme }) => theme.primary}15 0%, transparent 50%),
-    radial-gradient(circle at 80% 70%, ${({ theme }) => theme.primary}15 0%, transparent 50%);
+    radial-gradient(circle at 20% 30%, ${({ theme }) => theme.primary}10 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, ${({ theme }) => theme.primary}10 0%, transparent 50%);
   filter: blur(60px);
   z-index: 0;
   pointer-events: none;
@@ -113,7 +113,7 @@ const HeroContent = styled(motion.div)`
 `;
 
 const Greeting = styled.h2`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 1.5rem;
   margin-bottom: 1rem;
   font-weight: 500;
@@ -125,6 +125,7 @@ const Name = styled.h1`
   line-height: 1.2;
   padding-bottom: 0.2em;
   word-break: break-word;
+  color: ${({ theme }) => theme.onSurface};
   
   @media (max-width: 768px) {
     font-size: 2.5rem;
@@ -134,7 +135,7 @@ const Name = styled.h1`
 
 const Title = styled.div`
   font-size: 2rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 4rem;
   min-height: 3rem;
   line-height: 1.5;
@@ -147,7 +148,7 @@ const Title = styled.div`
 
 const Description = styled.p`
   font-size: 1.25rem;
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   line-height: 1.8;
   margin-bottom: 3rem;
   max-width: 700px;
@@ -172,7 +173,7 @@ const CTAContainer = styled.div`
 
 const Button = styled.a`
   padding: 1rem 2rem;
-  border-radius: 50px;
+  border-radius: 0.75rem;
   font-weight: 600;
   font-size: 1.1rem;
   text-decoration: none;
@@ -182,6 +183,7 @@ const Button = styled.a`
   gap: 0.75rem;
   transition: all 0.3s ease;
   white-space: nowrap;
+  border: none;
   
   @media (max-width: 768px) {
     padding: 0.9rem 1.5rem;
@@ -191,25 +193,24 @@ const Button = styled.a`
 `;
 
 const PrimaryButton = styled(Button)`
-  background: ${({ theme }) => theme.accent};
-  color: white;
-  border: none;
-  box-shadow: 0 4px 15px ${({ theme }) => theme.primary}40;
+  background: linear-gradient(135deg, ${({ theme }) => theme.primaryDim} 0%, ${({ theme }) => theme.primary} 100%);
+  color: ${({ theme }) => theme.onPrimaryFixed};
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
 
   &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px ${({ theme }) => theme.primary}60;
+    transform: scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
   }
 `;
 
 const SecondaryButton = styled(Button)`
-  background: ${({ theme }) => theme.backgroundSecondary};
-  color: ${({ theme }) => theme.text};
-  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surfaceContainerHighest};
+  color: ${({ theme }) => theme.onSurface};
+  border: none;
 
   &:hover {
-    background: ${({ theme }) => theme.border};
-    transform: translateY(-2px);
+    background: ${({ theme }) => theme.surfaceContainerHigh};
+    transform: scale(1.02);
   }
 `;
 
@@ -219,8 +220,8 @@ const Avatar = styled(motion.div)`
   border-radius: 50%;
   margin-bottom: 2rem;
   padding: 4px;
-  background: ${({ theme }) => theme.accent};
-  box-shadow: 0 0 20px ${({ theme }) => theme.primary}40;
+  background: linear-gradient(135deg, ${({ theme }) => theme.primaryDim} 0%, ${({ theme }) => theme.primary} 100%);
+  box-shadow: 0 0 20px rgba(133, 173, 255, 0.3);
   
   @media (max-width: 768px) {
     width: 120px;
@@ -233,7 +234,7 @@ const Avatar = styled(motion.div)`
     height: 100%;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid ${({ theme }) => theme.background};
+    border: 4px solid ${({ theme }) => theme.surface};
   }
 `;
 

@@ -13,9 +13,9 @@ export const GlobalStyles = createGlobalStyle<{ theme: ThemeType }>`
     font-family: ${fontConfig.primary};
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: ${({ theme }) => theme.background};
-    color: ${({ theme }) => theme.text};
-    transition: all 0.3s ease-in-out;
+    background-color: ${({ theme }) => theme.surface};
+    color: ${({ theme }) => theme.onSurfaceVariant};
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
   }
 
   a {
@@ -24,12 +24,13 @@ export const GlobalStyles = createGlobalStyle<{ theme: ThemeType }>`
     transition: color 0.3s ease;
 
     &:hover {
-      color: ${({ theme }) => theme.text};
+      color: ${({ theme }) => theme.onSurface};
     }
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: ${fontConfig.secondary};
+    font-family: ${fontConfig.primary};
+    color: ${({ theme }) => theme.onSurface};
   }
 
   code {
@@ -41,16 +42,16 @@ export const GlobalStyles = createGlobalStyle<{ theme: ThemeType }>`
   }
 
   ::-webkit-scrollbar-track {
-    background: ${({ theme }) => theme.backgroundSecondary};
+    background: ${({ theme }) => theme.surfaceContainerLow};
   }
 
   ::-webkit-scrollbar-thumb {
-    background: ${({ theme }) => theme.border};
+    background: ${({ theme }) => theme.outlineVariant};
     border-radius: 4px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: ${({ theme }) => theme.textSecondary};
+    background: ${({ theme }) => theme.primary};
   }
 
   @media print {

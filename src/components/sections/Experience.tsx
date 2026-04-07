@@ -79,7 +79,7 @@ const Experience = () => {
 
 const ExperienceSection = styled.section`
   padding: 6rem 1rem;
-  background: ${({ theme }) => theme.background};
+  background: ${({ theme }) => theme.surface};
   position: relative;
 `;
 
@@ -87,6 +87,7 @@ const SectionTitle = styled.h2`
   font-size: 3rem;
   text-align: center;
   margin-bottom: 4rem;
+  color: ${({ theme }) => theme.onSurface};
 `;
 
 const Timeline = styled.div`
@@ -101,7 +102,7 @@ const Timeline = styled.div`
     top: 0;
     bottom: 0;
     width: 2px;
-    background: ${({ theme }) => theme.border};
+    background: ${({ theme }) => theme.outlineVariant};
     
     @media (min-width: 768px) {
       left: 50%;
@@ -155,7 +156,7 @@ const TimelineContent = styled.div`
       height: 12px;
       border-radius: 50%;
       background: ${({ theme }) => theme.primary};
-      border: 2px solid ${({ theme }) => theme.background};
+      border: 2px solid ${({ theme }) => theme.surface};
     }
   }
   
@@ -168,7 +169,7 @@ const TimelineContent = styled.div`
       height: 16px;
       border-radius: 50%;
       background: ${({ theme }) => theme.primary};
-      border: 4px solid ${({ theme }) => theme.background};
+      border: 4px solid ${({ theme }) => theme.surface};
       z-index: 1;
     }
     
@@ -202,9 +203,9 @@ const RoleWrapper = styled.div`
 const IconBox = styled.div`
   width: 40px;
   height: 40px;
-  border-radius: 12px;
-  background: ${({ theme }) => theme.primary}20;
-  color: ${({ theme }) => theme.primary};
+  border-radius: 0.5rem;
+  background: ${({ theme }) => theme.primaryContainer};
+  color: ${({ theme }) => theme.onPrimaryContainer};
   display: flex;
   align-items: center;
   justify-content: center;
@@ -212,13 +213,13 @@ const IconBox = styled.div`
 
 const Role = styled.h3`
   font-size: 1.3rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 0.35rem;
   font-weight: 600;
 `;
 
 const Company = styled.div`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 0.9rem;
 `;
 
@@ -226,22 +227,22 @@ const Period = styled.div`
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 0.9rem;
-  background: ${({ theme }) => theme.background};
+  background: ${({ theme }) => theme.surfaceContainerHigh};
   padding: 0.5rem 1rem;
-  border-radius: 20px;
-  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 0.5rem;
+  border: none;
 `;
 
 const Description = styled.p`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   line-height: 1.6;
   margin-bottom: 1.5rem;
 `;
 
 const DescriptionList = styled.ul`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   margin: 0 0 0.75rem 1.25rem;
   padding: 0;
   line-height: 1.6;
@@ -268,19 +269,20 @@ const DescriptionItem = styled.li`
 
 const ShowMoreButton = styled.button`
   background: transparent;
-  border: 1px solid ${({ theme }) => theme.primary}40;
+  border: 1px solid ${({ theme }) => theme.primary};
   color: ${({ theme }) => theme.primary};
   cursor: pointer;
   font-weight: 600;
   padding: 0.35rem 0.75rem;
   margin-top: 0.5rem;
-  border-radius: 4px;
+  border-radius: 0.25rem;
   transition: all 0.2s ease;
   font-size: 0.85rem;
 
   &:hover {
-    background: ${({ theme }) => theme.primary}10;
-    border-color: ${({ theme }) => theme.primary}80;
+    background: ${({ theme }) => theme.primaryContainer};
+    color: ${({ theme }) => theme.onPrimaryContainer};
+    border-color: ${({ theme }) => theme.primary};
   }
 
   &:active {
@@ -296,17 +298,17 @@ const TechStack = styled.div`
 `;
 
 const TechTag = styled.span`
-  background: ${({ theme }) => theme.primary}15;
-  color: ${({ theme }) => theme.primary};
+  background: ${({ theme }) => theme.secondaryContainer};
+  color: ${({ theme }) => theme.onSecondaryContainer};
   padding: 0.35rem 0.85rem;
-  border-radius: 20px;
+  border-radius: 9999px;
   font-size: 0.85rem;
   font-weight: 500;
   transition: all 0.2s ease;
-  border: 1px solid ${({ theme }) => theme.primary}30;
+  border: none;
 
   &:hover {
-    background: ${({ theme }) => theme.primary}25;
+    background: ${({ theme }) => theme.secondary};
     transform: translateY(-2px);
   }
 `;

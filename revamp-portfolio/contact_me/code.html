@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Digital Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#0e0e0e",
+                    "outline-variant": "#484847",
+                    "surface": "#0e0e0e",
+                    "primary-fixed": "#6c9fff",
+                    "on-secondary-fixed-variant": "#2c48ac",
+                    "on-error-container": "#ffa8a3",
+                    "secondary-container": "#1f3da1",
+                    "on-tertiary-fixed-variant": "#6a1f76",
+                    "outline": "#767575",
+                    "on-secondary-fixed": "#00288d",
+                    "background": "#0e0e0e",
+                    "on-secondary-container": "#c5ceff",
+                    "surface-container": "#1a1a1a",
+                    "on-primary-fixed-variant": "#002a61",
+                    "primary": "#85adff",
+                    "on-background": "#ffffff",
+                    "primary-container": "#6c9fff",
+                    "inverse-on-surface": "#565555",
+                    "inverse-primary": "#005bc2",
+                    "primary-dim": "#0070eb",
+                    "on-surface-variant": "#adaaaa",
+                    "on-error": "#490006",
+                    "error": "#ff716c",
+                    "on-primary": "#002c65",
+                    "secondary-fixed-dim": "#b4c1ff",
+                    "on-primary-container": "#00214f",
+                    "on-tertiary": "#6b1f77",
+                    "tertiary": "#fab0ff",
+                    "secondary-dim": "#7f98ff",
+                    "tertiary-fixed-dim": "#e48fec",
+                    "on-tertiary-fixed": "#41004d",
+                    "surface-container-low": "#131313",
+                    "inverse-surface": "#fcf9f8",
+                    "secondary": "#7f98ff",
+                    "surface-container-highest": "#262626",
+                    "on-secondary": "#00185e",
+                    "on-surface": "#ffffff",
+                    "tertiary-container": "#f39cfb",
+                    "error-dim": "#d7383b",
+                    "surface-variant": "#262626",
+                    "on-primary-fixed": "#000000",
+                    "tertiary-fixed": "#f39cfb",
+                    "surface-bright": "#2c2c2c",
+                    "primary-fixed-dim": "#5191ff",
+                    "surface-tint": "#85adff",
+                    "surface-container-high": "#20201f",
+                    "surface-container-lowest": "#000000",
+                    "tertiary-dim": "#e48fec",
+                    "on-tertiary-container": "#60136d",
+                    "error-container": "#9f0519",
+                    "secondary-fixed": "#c6cfff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-md shadow-2xl shadow-black/40">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-primary-dim/30">
+<img alt="Professional Profile Portrait" class="w-full h-full object-cover" data-alt="Professional studio portrait of a confident creative director with soft cinematic lighting and dark minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB7mGP0MY3l9pYLpeMILWnv6zP-2YGhz1BVczJsYxL9M1nBzKaVM_CATtfrFYVQJz1sPSctQc6d_JPL_WY05eNOLoOctnU9q9OSvwgP47gCd79v6CkzPK_0IVM7cgsMAQRdOuwj5MEd8-Bz5t0m07LzxicfRDq-rNuI0TOjfwGMcsBlK2_fCanlHIsqDmDpsH0ja1dFZFnAbNi26g86y4Xac4q12N3DUdNpLFQKsqH24WrmH-N7sX3r7vWfIpGPSIxbLvUK9DQUNtc"/>
+</div>
+<h1 class="text-xl font-bold tracking-tighter text-white">Digital Curator</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-neutral-500 font-['Inter'] font-medium tracking-[-0.02em] hover:bg-white/5 transition-colors px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-neutral-500 font-['Inter'] font-medium tracking-[-0.02em] hover:bg-white/5 transition-colors px-3 py-1 rounded-lg" href="#">Work</a>
+<a class="text-neutral-500 font-['Inter'] font-medium tracking-[-0.02em] hover:bg-white/5 transition-colors px-3 py-1 rounded-lg" href="#">Skills</a>
+<a class="text-white font-semibold font-['Inter'] tracking-[-0.02em] px-3 py-1 rounded-lg" href="#">Contact</a>
+</nav>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-4xl mx-auto space-y-12">
+<!-- Hero Section -->
+<section class="space-y-4">
+<h2 class="text-5xl md:text-7xl font-extrabold tracking-[-0.04em] text-white">
+                Get in <span class="text-transparent bg-clip-text bg-gradient-to-br from-primary-dim to-primary">touch</span>.
+            </h2>
+<p class="text-on-surface-variant body-lg max-w-lg leading-relaxed">
+                Have a project in mind or just want to say hi? I'm currently available for selective partnerships and consulting.
+            </p>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+<!-- Contact Form -->
+<section class="md:col-span-3 bg-surface-container-low p-8 rounded-xl shadow-lg">
+<form action="#" class="space-y-6" method="POST">
+<div class="space-y-2">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary" for="name">Name</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 px-5 text-on-surface placeholder:text-neutral-600 focus:ring-1 focus:ring-primary transition-all" id="name" name="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary" for="email">Email</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 px-5 text-on-surface placeholder:text-neutral-600 focus:ring-1 focus:ring-primary transition-all" id="email" name="email" placeholder="hello@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary" for="message">Message</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-xl py-4 px-5 text-on-surface placeholder:text-neutral-600 focus:ring-1 focus:ring-primary transition-all resize-none" id="message" name="message" placeholder="Tell me about your project..." rows="5"></textarea>
+</div>
+<button class="w-full py-4 rounded-xl bg-gradient-to-br from-primary-dim to-primary text-on-primary-fixed font-bold text-lg active:scale-95 transition-all shadow-xl shadow-primary-dim/20" type="submit">
+                        Send Inquiry
+                    </button>
+</form>
+</section>
+<!-- Socials & Meta -->
+<section class="md:col-span-2 space-y-6">
+<div class="bg-surface-container p-6 rounded-xl space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Social Connections</h3>
+<div class="grid grid-cols-1 gap-3">
+<a class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-highest hover:bg-surface-bright transition-all group" href="#">
+<div class="w-10 h-10 rounded-lg bg-[#0a66c2]/20 flex items-center justify-center text-[#0a66c2]">
+<span class="material-symbols-outlined">link</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">LinkedIn</p>
+<p class="text-[10px] text-neutral-500 uppercase tracking-wider">Professional Network</p>
+</div>
+<span class="material-symbols-outlined text-neutral-600 group-hover:text-primary transition-colors">arrow_outward</span>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-highest hover:bg-surface-bright transition-all group" href="#">
+<div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">code</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">GitHub</p>
+<p class="text-[10px] text-neutral-500 uppercase tracking-wider">Source Code</p>
+</div>
+<span class="material-symbols-outlined text-neutral-600 group-hover:text-primary transition-colors">arrow_outward</span>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-highest hover:bg-surface-bright transition-all group" href="#">
+<div class="w-10 h-10 rounded-lg bg-[#1da1f2]/20 flex items-center justify-center text-[#1da1f2]">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">Twitter / X</p>
+<p class="text-[10px] text-neutral-500 uppercase tracking-wider">Quick Updates</p>
+</div>
+<span class="material-symbols-outlined text-neutral-600 group-hover:text-primary transition-colors">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- Let's Build Sign-off -->
+<div class="relative overflow-hidden p-8 rounded-xl bg-primary-container text-on-primary-container shadow-2xl shadow-primary-dim/10">
+<div class="relative z-10 space-y-4">
+<span class="material-symbols-outlined text-4xl" data-weight="fill">handshake</span>
+<h4 class="text-2xl font-bold tracking-tight">Let's build something together.</h4>
+<p class="text-sm opacity-80 leading-relaxed font-medium">Focused on results, driven by design, and ready to scale your next digital experience.</p>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-20 transform rotate-12">
+<span class="material-symbols-outlined text-[160px]">auto_awesome</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="py-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs font-medium text-neutral-500 uppercase tracking-widest">© 2024 Digital Curator Studio</p>
+<div class="flex gap-6">
+<a class="text-xs font-bold text-white hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="text-xs font-bold text-white hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar (Visible on Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-3xl bg-[#131313]/80 backdrop-blur-xl flex justify-around items-end pb-safe pt-2 px-4 shadow-[0_-10px_30px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Skills</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#0070eb] to-[#85adff] text-white rounded-2xl px-5 py-2.5 mb-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-0.5">Contact</span>
+</a>
+</nav>
+</body></html>

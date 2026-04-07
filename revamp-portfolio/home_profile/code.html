@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#0e0e0e",
+                    "outline-variant": "#484847",
+                    "surface": "#0e0e0e",
+                    "primary-fixed": "#6c9fff",
+                    "on-secondary-fixed-variant": "#2c48ac",
+                    "on-error-container": "#ffa8a3",
+                    "secondary-container": "#1f3da1",
+                    "on-tertiary-fixed-variant": "#6a1f76",
+                    "outline": "#767575",
+                    "on-secondary-fixed": "#00288d",
+                    "background": "#0e0e0e",
+                    "on-secondary-container": "#c5ceff",
+                    "surface-container": "#1a1a1a",
+                    "on-primary-fixed-variant": "#002a61",
+                    "primary": "#85adff",
+                    "on-background": "#ffffff",
+                    "primary-container": "#6c9fff",
+                    "inverse-on-surface": "#565555",
+                    "inverse-primary": "#005bc2",
+                    "primary-dim": "#0070eb",
+                    "on-surface-variant": "#adaaaa",
+                    "on-error": "#490006",
+                    "error": "#ff716c",
+                    "on-primary": "#002c65",
+                    "secondary-fixed-dim": "#b4c1ff",
+                    "on-primary-container": "#00214f",
+                    "on-tertiary": "#6b1f77",
+                    "tertiary": "#fab0ff",
+                    "secondary-dim": "#7f98ff",
+                    "tertiary-fixed-dim": "#e48fec",
+                    "on-tertiary-fixed": "#41004d",
+                    "surface-container-low": "#131313",
+                    "inverse-surface": "#fcf9f8",
+                    "secondary": "#7f98ff",
+                    "surface-container-highest": "#262626",
+                    "on-secondary": "#00185e",
+                    "on-surface": "#ffffff",
+                    "tertiary-container": "#f39cfb",
+                    "error-dim": "#d7383b",
+                    "surface-variant": "#262626",
+                    "on-primary-fixed": "#000000",
+                    "tertiary-fixed": "#f39cfb",
+                    "surface-bright": "#2c2c2c",
+                    "primary-fixed-dim": "#5191ff",
+                    "surface-tint": "#85adff",
+                    "surface-container-high": "#20201f",
+                    "surface-container-lowest": "#000000",
+                    "tertiary-dim": "#e48fec",
+                    "on-tertiary-container": "#60136d",
+                    "error-container": "#9f0519",
+                    "secondary-fixed": "#c6cfff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0e0e0e; color: white; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, rgba(0, 112, 235, 0.15) 0%, rgba(14, 14, 14, 0) 70%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-md shadow-2xl shadow-black/40">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden border border-outline-variant/15">
+<img alt="Professional Profile" class="w-full h-full object-cover" data-alt="Close-up professional studio portrait of a confident man with subtle lighting and a dark neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAipiI8EW8hgVzYKnxuQJjFAgvx8nWIHvFmieO4LX25Yc68FSIrLhZIezyUyVTmG3DmCUEZXet9F9y4ae7_RfIf3a_pAzJkmZFMQqtx8_mqhHpKWYFsZQTptzFlP1gzq9Cta6rvpsTaEB-NqC7XDnojQ25z2Fft3AN1Cn7rs18oPVSL9cpMCRP4kTHHZVfhMtxHQy_VEf0uTQYbPaSW4chMef4upzlbAcTNeHqn67BMNodoVsQyhgU6lyq-RMNtp3EHbUW9ZzXmIzx"/>
+</div>
+<span class="text-xl font-bold tracking-tighter text-white font-['Inter']">Digital Curator</span>
+</div>
+<div class="hidden md:flex gap-8 items-center font-['Inter'] font-medium tracking-[-0.02em]">
+<a class="text-white font-semibold" href="#">Home</a>
+<a class="text-neutral-500 hover:bg-white/5 transition-colors px-3 py-1 rounded-lg" href="#">Work</a>
+<a class="text-neutral-500 hover:bg-white/5 transition-colors px-3 py-1 rounded-lg" href="#">Skills</a>
+<button class="bg-gradient-to-br from-primary-dim to-primary text-on-primary-fixed px-5 py-2 rounded-xl font-semibold active:opacity-80 active:scale-95 transition-all">Contact</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-white">menu</span>
+</div>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center relative overflow-hidden px-6 pt-20 pb-32">
+<!-- Ambient Background Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-[600px] hero-gradient pointer-events-none"></div>
+<section class="relative z-10 w-full max-w-4xl flex flex-col items-center text-center">
+<!-- Avatar Anchor -->
+<div class="mb-8 p-1.5 rounded-full bg-gradient-to-br from-primary-dim to-primary/20">
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-full border-[6px] border-surface overflow-hidden shadow-2xl">
+<img alt="Your Name" class="w-full h-full object-cover" data-alt="Professional studio headshot of a creative professional against a minimalist dark grey background, soft key lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh0AKVS7BIltQJqPJVxBe6JeOfKLroVLiB5g5_roMi7QSlz6GX7-E4F9smrqhO5nyCbcEkVtmriylH6QkjxzYmOv-JLScZWLulS233aPAVsuJhUhvFxO44Ie03qtzDBSbwtdErJcrJDRXYQtmN0498G_VOtc45hhVyJ98uV_OUu2rEiJsuQY6R1T_5buQgvYHuDAq9yBzHCyLDTPgvcCezm2_N33x_1HuHUy07eRAo3_UxFzaDDa2kTCcud8QfvRrRO4hMcomcLsWb"/>
+</div>
+</div>
+<!-- Identity -->
+<div class="space-y-4 mb-10">
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-white leading-tight">
+                    Alex <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-fixed">Rivers</span>
+</h1>
+<h2 class="text-xl md:text-2xl font-medium text-primary tracking-wide uppercase font-label">
+                    Full Stack Developer &amp; UX Designer
+                </h2>
+<p class="max-w-2xl mx-auto text-on-surface-variant text-lg md:text-xl leading-relaxed font-body">
+                    Crafting high-fidelity digital experiences where technical precision meets editorial aesthetics. Specialized in building scalable applications with a focus on human-centric design.
+                </p>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="bg-gradient-to-br from-primary-dim to-primary text-on-primary-fixed px-10 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary-dim/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">download</span>
+                    Download Resume
+                </button>
+<button class="glass-panel text-white border border-outline-variant/15 px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/5 active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">mail</span>
+                    Contact Me
+                </button>
+</div>
+<!-- Social/Meta Bento Section (Subtle) -->
+<div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4 w-full text-left">
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/10">
+<span class="text-primary text-sm font-bold uppercase tracking-widest block mb-1">Experience</span>
+<span class="text-white text-2xl font-bold">8+ Years</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/10">
+<span class="text-primary text-sm font-bold uppercase tracking-widest block mb-1">Projects</span>
+<span class="text-white text-2xl font-bold">120+ Live</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/10">
+<span class="text-primary text-sm font-bold uppercase tracking-widest block mb-1">Location</span>
+<span class="text-white text-2xl font-bold">London, UK</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/10">
+<span class="text-primary text-sm font-bold uppercase tracking-widest block mb-1">Availability</span>
+<span class="text-white text-2xl font-bold">Freelance</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl bg-[#131313]/80 backdrop-blur-xl md:hidden">
+<div class="flex justify-around items-end pb-safe pt-2 px-4 w-full">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#0070eb] to-[#85adff] text-white rounded-2xl px-5 py-2.5 mb-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- Work -->
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Work</span>
+</a>
+<!-- Skills -->
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Skills</span>
+</a>
+<!-- Contact -->
+<a class="flex flex-col items-center justify-center text-neutral-500 py-2 hover:text-white transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-['Inter'] uppercase tracking-widest mt-1">Contact</span>
+</a>
+</div>
+</nav>
+</body></html>

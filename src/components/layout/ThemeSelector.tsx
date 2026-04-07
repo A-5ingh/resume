@@ -55,7 +55,7 @@ const Container = styled.div`
 const ToggleButton = styled(motion.button)`
   background: transparent;
   border: none;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   cursor: pointer;
   padding: 8px;
   border-radius: 50%;
@@ -65,7 +65,7 @@ const ToggleButton = styled(motion.button)`
   transition: background 0.3s ease;
 
   &:hover {
-    background: ${({ theme }) => theme.hover};
+    background: ${({ theme }) => theme.surfaceContainerHigh};
   }
 `;
 
@@ -74,12 +74,12 @@ const Dropdown = styled(motion.div)`
   top: 100%;
   right: 0;
   margin-top: 0.5rem;
-  background: ${({ theme }) => theme.backgroundSecondary};
-  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surfaceContainer};
+  border: 1px solid ${({ theme }) => theme.outline};
   border-radius: 0.75rem;
   padding: 0.5rem;
   min-width: 150px;
-  box-shadow: ${({ theme }) => theme.shadow};
+  box-shadow: ${({ theme }) => rgba(0, 0, 0, 0.4)};
   z-index: 50;
 `;
 
@@ -90,15 +90,15 @@ const Option = styled.button<{ isActive: boolean }>`
   width: 100%;
   padding: 0.5rem 0.75rem;
   border: none;
-  background: ${({ isActive, theme }) => isActive ? theme.hover : 'transparent'};
-  color: ${({ theme }) => theme.text};
+  background: ${({ isActive, theme }) => isActive ? theme.surfaceContainerHigh : 'transparent'};
+  color: ${({ theme }) => theme.onSurface};
   cursor: pointer;
   border-radius: 0.5rem;
   transition: all 0.2s ease;
   text-align: left;
 
   &:hover {
-    background: ${({ theme }) => theme.hover};
+    background: ${({ theme }) => theme.surfaceContainerHigh};
   }
 `;
 

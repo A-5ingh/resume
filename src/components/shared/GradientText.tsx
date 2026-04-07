@@ -2,7 +2,7 @@ import styled from 'styled-components';
 import { motion } from 'framer-motion';
 
 export const GradientText = styled(motion.span)`
-  background: ${({ theme }) => theme.accent};
+  background: linear-gradient(135deg, ${({ theme }) => theme.primaryDim}, ${({ theme }) => theme.primary});
   color: ${({ theme }) => theme.primary}; /* Fallback color */
   background-clip: text;
   -webkit-background-clip: text;

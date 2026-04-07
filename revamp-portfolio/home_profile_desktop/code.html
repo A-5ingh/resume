@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary": "#6b1f77",
+                "primary": "#85adff",
+                "outline": "#767575",
+                "on-background": "#ffffff",
+                "inverse-on-surface": "#565555",
+                "secondary-dim": "#7f98ff",
+                "tertiary-dim": "#e48fec",
+                "primary-container": "#6c9fff",
+                "on-error": "#490006",
+                "surface-variant": "#262626",
+                "error-container": "#9f0519",
+                "tertiary-fixed": "#f39cfb",
+                "surface-bright": "#2c2c2c",
+                "on-secondary-container": "#c5ceff",
+                "on-secondary-fixed-variant": "#2c48ac",
+                "surface-tint": "#85adff",
+                "background": "#0e0e0e",
+                "on-surface": "#ffffff",
+                "surface-container-lowest": "#000000",
+                "secondary": "#7f98ff",
+                "secondary-fixed": "#c6cfff",
+                "error-dim": "#d7383b",
+                "on-primary-container": "#00214f",
+                "surface-container-low": "#131313",
+                "primary-fixed-dim": "#5191ff",
+                "tertiary-container": "#f39cfb",
+                "tertiary": "#fab0ff",
+                "on-surface-variant": "#adaaaa",
+                "inverse-primary": "#005bc2",
+                "secondary-fixed-dim": "#b4c1ff",
+                "error": "#ff716c",
+                "on-tertiary-fixed": "#41004d",
+                "primary-fixed": "#6c9fff",
+                "on-primary": "#002c65",
+                "on-tertiary-fixed-variant": "#6a1f76",
+                "on-error-container": "#ffa8a3",
+                "secondary-container": "#1f3da1",
+                "surface-dim": "#0e0e0e",
+                "surface-container-high": "#20201f",
+                "primary-dim": "#0070eb",
+                "inverse-surface": "#fcf9f8",
+                "surface": "#0e0e0e",
+                "surface-container-highest": "#262626",
+                "on-secondary-fixed": "#00288d",
+                "on-primary-fixed": "#000000",
+                "surface-container": "#1a1a1a",
+                "on-secondary": "#00185e",
+                "tertiary-fixed-dim": "#e48fec",
+                "on-tertiary-container": "#60136d",
+                "on-primary-fixed-variant": "#002a61",
+                "outline-variant": "#484847"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0e0e0e;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(38, 38, 38, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0070eb 0%, #85adff 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(133, 173, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)] hidden md:flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-white">CURATOR</div>
+<div class="flex gap-8 items-center">
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-white font-bold border-b-2 border-[#007AFF] pb-1" href="#">Exhibition</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Archive</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Manifesto</a>
+<a class="font-['Inter'] font-medium tracking-tight text-sm text-[#adaaaa] hover:text-white transition-colors" href="#">Process</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-xl font-medium hover:scale-95 duration-200 ease-out transition-all">
+            Connect
+        </button>
+</nav>
+<!-- Side Navigation Bar (Anchored) -->
+<aside class="hidden lg:flex flex-col fixed left-0 top-0 h-screen py-8 w-64 border-r border-[#262626]/15 bg-[#131313] z-40">
+<div class="px-8 mb-12">
+<div class="w-12 h-12 rounded-full mb-4 overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a confident male developer in a dark minimalist studio setting with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAysgBY3LKy6FHl0-ZFc6ECGrgrlxSsvYZK2rR7G6wha0194ePOMiA4LaMmhYhcieh-l7TZkgfmA7rUuRUEYtDSb2Qij5XczYw3L9MK22R7tBYMc3A3K6rCU7tZamfDxZ0Hl6qB_kGQ0K3kRd-TX6MKU1aBALP-bb7N5qHtUXFMmZL31PdyXHWYtOUzoqHI-z_WiMjCphvaITisEh5A4LQIDVk9MgCyX_Ws8Q_4YRGsMnBhDKyLESqvnzaX0ZaahzJ1fJjdH7pI8-IH"/>
+</div>
+<h2 class="text-xl font-bold text-white uppercase tracking-tighter">Portfolio</h2>
+<p class="text-[#adaaaa] text-[10px] uppercase tracking-widest">Liquid Professionalism</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-8 py-3 bg-[#1a1a1a] text-[#007AFF] rounded-r-full transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-xs font-bold">Curated</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-3 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-xs">History</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-3 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">visibility</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-xs">Vision</span>
+</a>
+<a class="flex items-center gap-4 px-8 py-3 text-[#adaaaa] hover:bg-[#262626] transition-transform duration-300" href="#">
+<span class="material-symbols-outlined">architecture</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-xs">Method</span>
+</a>
+</nav>
+</aside>
+<main class="lg:ml-64 pt-32 px-6 md:px-12 pb-24 max-w-[1440px] mx-auto">
+<!-- Hero Section: The Curator Canvas -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-24">
+<div class="lg:col-span-8">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Full Stack Developer &amp; AI Engineer</span>
+<h1 class="text-7xl md:text-9xl font-black tracking-tighter text-white mb-8 leading-[0.85] text-glow">
+                    Aman <br/> Singh
+                </h1>
+<p class="text-on-surface-variant text-xl max-w-xl leading-relaxed font-light">
+                    Architecting high-performance digital ecosystems through the lens of artificial intelligence and minimalist engineering.
+                </p>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-6">
+<div class="surface-container-low p-8 rounded-[2rem] border-none shadow-xl">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">verified_user</span>
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Available Now</div>
+</div>
+<p class="text-on-surface-variant text-sm mb-6">Currently accepting bespoke collaborations and leadership roles in AI-driven startups.</p>
+<button class="w-full hero-gradient text-on-primary-fixed py-4 rounded-xl font-bold uppercase tracking-widest text-xs flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined text-sm">download</span>
+                        Download CV
+                    </button>
+</div>
+</div>
+</section>
+<!-- Bento Stats Grid -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-24">
+<div class="bg-surface-container p-8 rounded-[1.5rem] flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="text-on-surface-variant uppercase text-[10px] tracking-[0.2em] font-bold">Experience</span>
+<div>
+<h3 class="text-5xl font-black text-white">08</h3>
+<p class="text-on-surface-variant text-xs">Years Professional</p>
+</div>
+</div>
+<div class="bg-surface-container p-8 rounded-[1.5rem] flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="text-on-surface-variant uppercase text-[10px] tracking-[0.2em] font-bold">Projects</span>
+<div>
+<h3 class="text-5xl font-black text-white">42+</h3>
+<p class="text-on-surface-variant text-xs">Shipped Worldwide</p>
+</div>
+</div>
+<div class="bg-surface-container p-8 rounded-[1.5rem] flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="text-on-surface-variant uppercase text-[10px] tracking-[0.2em] font-bold">Location</span>
+<div>
+<h3 class="text-3xl font-black text-white">Toronto</h3>
+<p class="text-on-surface-variant text-xs">EST Timezone (UTC-5)</p>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-[1.5rem] flex flex-col justify-between aspect-square md:aspect-auto text-on-primary-container">
+<span class="uppercase text-[10px] tracking-[0.2em] font-bold">Stack</span>
+<div class="flex flex-wrap gap-2">
+<span class="bg-white/20 px-2 py-1 rounded-md text-[9px] font-bold uppercase">React</span>
+<span class="bg-white/20 px-2 py-1 rounded-md text-[9px] font-bold uppercase">PyTorch</span>
+<span class="bg-white/20 px-2 py-1 rounded-md text-[9px] font-bold uppercase">Node</span>
+<span class="bg-white/20 px-2 py-1 rounded-md text-[9px] font-bold uppercase">AWS</span>
+</div>
+</div>
+</section>
+<!-- Featured Work: Asymmetric Exhibition -->
+<section class="space-y-32">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="w-full lg:w-3/5 aspect-video rounded-[2rem] overflow-hidden bg-surface-container relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract 3D digital render of fluid blue waves and light reflections on a dark background, high-end editorial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFGdvOZMi1qkgkZBd4VWOOQL7OwK3yWxQ5n6oqXXM5h6_mygYkAp2_bEvKDNlIsppzdOuY1LyWMuqoS3AnbP6WZfGqRVI1p7YhHgOp0L7HgTgLLybTlqmGL9OYYwOfybcdx7Ml1SfElkYLdZu29VvLeQwO8UXxMXj0NFJXxXdHscCTDtx30Qr6V09mBHln7ckcXdd2AhgMkl4nRBWqlkpsGJEHiycgag3JoRr8C29Dm4s50baN-45K1AqkOe15PlndE_UVBqA4B3Oe"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-12">
+<h4 class="text-3xl font-bold mb-2">Neural Nexus</h4>
+<p class="text-on-surface-variant max-w-md">Predictive analytics dashboard for high-frequency trading platforms.</p>
+</div>
+</div>
+<div class="w-full lg:w-2/5">
+<h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">Case Study 01</h2>
+<h3 class="text-4xl font-bold text-white mb-6 tracking-tight">The Neural Nexus Interface</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">A deep dive into building low-latency visualizers for complex data streams. Leveraged WebGL and custom CUDA kernels to render 1M+ data points in real-time.</p>
+<button class="text-white border-b border-primary pb-2 text-sm font-bold flex items-center gap-2 group">
+                        View Project Archive
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row-reverse gap-12 items-center">
+<div class="w-full lg:w-3/5 aspect-video rounded-[2rem] overflow-hidden bg-surface-container relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Retro-futuristic hardware interface with glowing blue circuits and sleek metallic surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY1XJHMVnO6wGaM834H5vsazBs3p-eykiGkjBRH4Mcwa5JyyGlCF56d1UyKbVzY4sFHJIlusNSOTdmjElOU8OMLM_ARjcqeErpFI-aRi82mfg55_KmpfhTKFfVYB2bTgfctZeZhk7OIo_Lrguy22Air39iF8fEH9q4pVcXOFCiXsThUJYvbgL_KOyizHIRKHxavgy7pkptMDFsqyiyASr9ZhVw-5egcwy9ztrWkBNmChH93z8o0TuzDp-KVaZFfxJqStSjKJMNAKWo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-12">
+<h4 class="text-3xl font-bold mb-2">Cyber Core</h4>
+<p class="text-on-surface-variant max-w-md">Open-source distributed computing framework for private LLM hosting.</p>
+</div>
+</div>
+<div class="w-full lg:w-2/5">
+<h2 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">Case Study 02</h2>
+<h3 class="text-4xl font-bold text-white mb-6 tracking-tight">Cyber Core Framework</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Designing a decentralized architecture for secure model weights. Focus on horizontal scalability and zero-trust authentication protocols.</p>
+<button class="text-white border-b border-primary pb-2 text-sm font-bold flex items-center gap-2 group">
+                        View Project Archive
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Footer Shell -->
+<footer class="mt-48 w-full border-t border-[#262626]/15 bg-[#0e0e0e] px-0 py-16 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<p class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa]">© 2024 LIQUID PROFESSIONALISM. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Legal</a>
+</div>
+</footer>
+</main>
+<!-- Floating Action Button for Mobile -->
+<div class="md:hidden fixed bottom-8 right-8 z-50">
+<button class="hero-gradient p-4 rounded-full shadow-2xl text-on-primary-fixed">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+</div>
+<!-- Mobile Navigation Bar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full glass-panel flex justify-around py-4 z-50 border-t border-white/10">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="text-[10px] uppercase tracking-tighter">Exhibits</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="text-[10px] uppercase tracking-tighter">History</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">visibility</span>
+<span class="text-[10px] uppercase tracking-tighter">Vision</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">architecture</span>
+<span class="text-[10px] uppercase tracking-tighter">Method</span>
+</button>
+</nav>
+</body></html>

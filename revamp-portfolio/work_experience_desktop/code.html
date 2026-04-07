@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#6b1f77",
+                    "primary": "#85adff",
+                    "outline": "#767575",
+                    "on-background": "#ffffff",
+                    "inverse-on-surface": "#565555",
+                    "secondary-dim": "#7f98ff",
+                    "tertiary-dim": "#e48fec",
+                    "primary-container": "#6c9fff",
+                    "on-error": "#490006",
+                    "surface-variant": "#262626",
+                    "error-container": "#9f0519",
+                    "tertiary-fixed": "#f39cfb",
+                    "surface-bright": "#2c2c2c",
+                    "on-secondary-container": "#c5ceff",
+                    "on-secondary-fixed-variant": "#2c48ac",
+                    "surface-tint": "#85adff",
+                    "background": "#0e0e0e",
+                    "on-surface": "#ffffff",
+                    "surface-container-lowest": "#000000",
+                    "secondary": "#7f98ff",
+                    "secondary-fixed": "#c6cfff",
+                    "error-dim": "#d7383b",
+                    "on-primary-container": "#00214f",
+                    "surface-container-low": "#131313",
+                    "primary-fixed-dim": "#5191ff",
+                    "tertiary-container": "#f39cfb",
+                    "tertiary": "#fab0ff",
+                    "on-surface-variant": "#adaaaa",
+                    "inverse-primary": "#005bc2",
+                    "secondary-fixed-dim": "#b4c1ff",
+                    "error": "#ff716c",
+                    "on-tertiary-fixed": "#41004d",
+                    "primary-fixed": "#6c9fff",
+                    "on-primary": "#002c65",
+                    "on-tertiary-fixed-variant": "#6a1f76",
+                    "on-error-container": "#ffa8a3",
+                    "secondary-container": "#1f3da1",
+                    "surface-dim": "#0e0e0e",
+                    "surface-container-high": "#20201f",
+                    "primary-dim": "#0070eb",
+                    "inverse-surface": "#fcf9f8",
+                    "surface": "#0e0e0e",
+                    "surface-container-highest": "#262626",
+                    "on-secondary-fixed": "#00288d",
+                    "on-primary-fixed": "#000000",
+                    "surface-container": "#1a1a1a",
+                    "on-secondary": "#00185e",
+                    "tertiary-fixed-dim": "#e48fec",
+                    "on-tertiary-container": "#60136d",
+                    "on-primary-fixed-variant": "#002a61",
+                    "outline-variant": "#484847"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .timeline-gradient-mask {
+            mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<nav class="hidden md:flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<div class="text-2xl font-black tracking-tighter text-white">CURATOR</div>
+<div class="flex gap-8 items-center font-['Inter'] font-medium tracking-tight text-sm">
+<a class="text-[#adaaaa] hover:text-white transition-colors" href="#">Exhibition</a>
+<a class="text-white font-bold border-b-2 border-[#007AFF] pb-1" href="#">Archive</a>
+<a class="text-[#adaaaa] hover:text-white transition-colors" href="#">Manifesto</a>
+<a class="text-[#adaaaa] hover:text-white transition-colors" href="#">Process</a>
+</div>
+<button class="bg-gradient-to-br from-primary-dim to-primary text-on-primary-fixed px-6 py-2 rounded-xl font-bold transition-all duration-300 hover:scale-95">Connect</button>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto">
+<header class="mb-20">
+<p class="text-primary font-label uppercase tracking-[0.2em] text-xs mb-4">Professional Narrative</p>
+<h1 class="text-5xl md:text-7xl font-headline font-black tracking-tighter mb-6">Archive of <br/><span class="text-on-surface-variant">Liquid Professionalism</span></h1>
+<div class="w-24 h-1 bg-gradient-to-r from-primary to-transparent rounded-full"></div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 relative">
+<div class="hidden lg:block lg:col-span-1 relative">
+<div class="absolute left-1/2 top-0 bottom-0 w-[2px] bg-surface-variant timeline-gradient-mask"></div>
+<div class="sticky top-40 flex flex-col items-center gap-24">
+<div class="w-4 h-4 rounded-full bg-primary ring-8 ring-primary/20 shadow-[0_0_20px_rgba(133,173,255,0.5)] z-10"></div>
+<div class="w-3 h-3 rounded-full bg-surface-variant z-10"></div>
+<div class="w-3 h-3 rounded-full bg-surface-variant z-10"></div>
+</div>
+</div>
+<div class="lg:col-span-11 space-y-16">
+<section class="grid grid-cols-1 md:grid-cols-10 gap-8 group">
+<div class="md:col-span-3">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant/10 group-hover:border-primary/30 transition-all duration-500">
+<p class="text-primary font-label text-sm font-bold tracking-widest mb-1">PRESENT</p>
+<h3 class="text-xl font-headline font-bold text-white mb-4">Lumina Systems</h3>
+<div class="aspect-square w-full rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern brutalist architecture office building at twilight with glowing interior blue lights and clean glass facades" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYfyBRjpDhURPOjQ5jw3AFEZb0lSLhtmWc-L-QXdi3WreyM4N6QimmOrg3HrlYLNvY-5q8oYpmg78_n5tl5PCXTP-Hvo2hmNNmKHnui1qHlNVnOXVgTtab7CHqmVExR01VLv9Ensut2VqksK1Xytq06ZtUweBhMAVMNufSJImXnRyRIyHCHjNE95yKBnicByXL9UeOVvCWnMsvEJpTVmI1MlnvJSU0rGZFcqoN-oq9zLBQ126c9xePoo92UnB3G1O5CE7c7ugWWX7U"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h2 class="text-3xl font-headline font-extrabold tracking-tight">Senior Software Engineer</h2>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-2xl">
+                            Leading the core platform architecture team in redefining cloud-native infrastructure. Orchestrating the migration of legacy monoliths into high-performance microservices while mentoring emerging talent in the "Liquid Architecture" methodology.
+                        </p>
+<div class="flex flex-wrap gap-2 mt-6">
+<span class="px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-wider">Cloud Native</span>
+<span class="px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-wider">Kubernetes</span>
+<span class="px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-wider">Rust</span>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-10 gap-8 group">
+<div class="md:col-span-3">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant/10 group-hover:border-primary/30 transition-all duration-500">
+<p class="text-on-surface-variant font-label text-sm font-bold tracking-widest mb-1">2020 — 2022</p>
+<h3 class="text-xl font-headline font-bold text-white mb-4">Vertex Creative</h3>
+<div class="aspect-square w-full rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Minimalist technology workspace with glowing neon blue highlights and high-end hardware on a dark desk surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfzp2q01MKjSEgNx4HEX2QZtKO1FiBFfs38yXhLGf5ZMITBM1asQoWqFD3eGFHxHvg5DcbJkaGeiAsQnKRsMU26si2YfALnsfMJMQgQEW-W0tbxJFFP2doaFhAAE5wlYexd0GriSSzWgZnbyeqM3_u7phMVuiDnoKLclvsYOy8L8l91agKZ7jYwRylKotb5G44emTwcdlyv4_34Fv72ETsEWzljtvF4WQJnimPLhCyhkixpshfKuD13k8qYKntvxp76HbwXxwmxVMS"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant">layers</span>
+<h2 class="text-3xl font-headline font-extrabold tracking-tight">Full Stack Developer</h2>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-2xl">
+                            Bridged the gap between experimental design and production-ready code. Developed immersive, motion-driven web experiences for global luxury brands, utilizing cutting-edge frontend frameworks and serverless backends.
+                        </p>
+<div class="flex flex-wrap gap-2 mt-6">
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">Next.js</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">GLSL</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">Node.js</span>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-10 gap-8 group">
+<div class="md:col-span-3">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant/10 group-hover:border-primary/30 transition-all duration-500">
+<p class="text-on-surface-variant font-label text-sm font-bold tracking-widest mb-1">2018 — 2020</p>
+<h3 class="text-xl font-headline font-bold text-white mb-4">Aura Mobile</h3>
+<div class="aspect-square w-full rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close-up of a mobile interface with abstract blue light reflections on a sleek smartphone screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpwPVkJLoe-aWB0-IBSAu3nFuGM9gdunKcqkoHO9AWFTWDAikJmYOULvLpieLmnFvobTDqrhnooVLg0RO3g6dqWwIA_twmrHUTIC-f-_xKML1tVVS3TqLUBvfeL_Uq5nJ0zUMS0YgPUXUcXBQ1Z1eUzkD5wI6EViJKDwEOyGBlaChsMApbc1TXMwJBtILVVa4IKFjjzEbvrQWNPtBmeSeQP_88-8JD7pDJheUCCxLkcabufCQmgldepcG6NIi36jqJLNHPFJUhXKSV"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant">smartphone</span>
+<h2 class="text-3xl font-headline font-extrabold tracking-tight">Software Engineer</h2>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-2xl">
+                            Focused on mobile-first interaction models and reactive state management. Contributed to the development of high-traffic consumer applications that emphasized performance on low-bandwidth networks.
+                        </p>
+<div class="flex flex-wrap gap-2 mt-6">
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">React Native</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">GraphQL</span>
+<span class="px-4 py-1.5 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-bold uppercase tracking-wider">Swift</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer class="w-full px-12 py-16 flex flex-col md:flex-row justify-between items-center gap-8 bg-[#0e0e0e] border-t border-[#262626]/15 font-['Inter'] text-[10px] tracking-widest uppercase">
+<div class="text-[#adaaaa]">© 2024 LIQUID PROFESSIONALISM. ALL RIGHTS RESERVED.</div>
+<div class="flex gap-8">
+<a class="text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="text-[#adaaaa] hover:text-[#007AFF] transition-opacity opacity-80 hover:opacity-100" href="#">Legal</a>
+</div>
+</footer>
+</body></html>

@@ -172,7 +172,7 @@ const Contact = () => {
 
 const ContactSection = styled.section`
   padding: 5rem 0;
-  background-color: ${({ theme }) => theme.background};
+  background-color: ${({ theme }) => theme.surface};
   position: relative;
   overflow: hidden;
 
@@ -186,7 +186,7 @@ const ContactSection = styled.section`
     background: linear-gradient(
       90deg,
       transparent,
-      ${({ theme }) => theme.primary}33,
+      ${({ theme }) => theme.primary}20,
       transparent
     );
   }
@@ -194,7 +194,7 @@ const ContactSection = styled.section`
 
 const SectionTitle = styled(motion.h2)`
   font-size: 2.5rem;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 3rem;
   text-align: center;
 `;
@@ -216,15 +216,15 @@ const ContentWrapper = styled.div`
 `;
 
 const ContactInfo = styled(motion.div)`
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainer};
   padding: 2rem;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px ${({ theme }) => theme.shadow};
-  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  border: none;
 `;
 
 const InfoText = styled.p`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 1.1rem;
   line-height: 1.6;
   margin-bottom: 2rem;
@@ -237,14 +237,14 @@ const SocialLinks = styled.div`
 `;
 
 const SocialLink = styled(motion.a)`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   text-decoration: none;
   font-size: 1.1rem;
   display: flex;
   align-items: center;
   gap: 0.75rem;
   padding: 0.5rem;
-  border-radius: 8px;
+  border-radius: 0.5rem;
   transition: all 0.2s ease;
 
   svg {
@@ -252,7 +252,7 @@ const SocialLink = styled(motion.a)`
   }
 
   &:hover {
-    background: ${({ theme }) => `${theme.primary}11`};
+    background: ${({ theme }) => theme.surfaceContainerHigh};
     transform: translateX(5px);
   }
 `;
@@ -261,11 +261,11 @@ const ContactForm = styled(motion.form)`
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainer};
   padding: 2rem;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px ${({ theme }) => theme.shadow};
-  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  border: none;
 `;
 
 const FormGroup = styled.div`
@@ -275,33 +275,33 @@ const FormGroup = styled.div`
 `;
 
 const Label = styled.label`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   font-size: 0.9rem;
   font-weight: 500;
 `;
 
 const Input = styled.input<{ hasError?: boolean }>`
   padding: 0.75rem 1rem;
-  border-radius: 8px;
-  border: 2px solid ${({ theme, hasError }) => hasError ? '#ef4444' : theme.border};
-  background-color: ${({ theme }) => theme.background};
-  color: ${({ theme }) => theme.text};
+  border-radius: 0.5rem;
+  border: 1px solid ${({ theme, hasError }) => hasError ? '#ff716c' : theme.outline};
+  background-color: ${({ theme }) => theme.surfaceContainerHighest};
+  color: ${({ theme }) => theme.onSurface};
   font-size: 1rem;
   transition: all 0.2s ease;
 
   &:focus {
     outline: none;
-    border-color: ${({ theme, hasError }) => hasError ? '#ef4444' : theme.primary};
-    box-shadow: 0 0 0 2px ${({ theme, hasError }) => hasError ? '#ef444433' : `${theme.primary}33`};
+    border-color: ${({ theme, hasError }) => hasError ? '#ff716c' : theme.primary};
+    box-shadow: 0 0 0 2px ${({ theme, hasError }) => hasError ? 'rgba(255, 113, 108, 0.2)' : 'rgba(133, 173, 255, 0.2)'};
   }
 `;
 
 const TextArea = styled.textarea<{ hasError?: boolean }>`
   padding: 0.75rem 1rem;
-  border-radius: 8px;
-  border: 2px solid ${({ theme, hasError }) => hasError ? '#ef4444' : theme.border};
-  background-color: ${({ theme }) => theme.background};
-  color: ${({ theme }) => theme.text};
+  border-radius: 0.5rem;
+  border: 1px solid ${({ theme, hasError }) => hasError ? '#ff716c' : theme.outline};
+  background-color: ${({ theme }) => theme.surfaceContainerHighest};
+  color: ${({ theme }) => theme.onSurface};
   font-size: 1rem;
   resize: vertical;
   min-height: 120px;
@@ -309,17 +309,17 @@ const TextArea = styled.textarea<{ hasError?: boolean }>`
 
   &:focus {
     outline: none;
-    border-color: ${({ theme, hasError }) => hasError ? '#ef4444' : theme.primary};
-    box-shadow: 0 0 0 2px ${({ theme, hasError }) => hasError ? '#ef444433' : `${theme.primary}33`};
+    border-color: ${({ theme, hasError }) => hasError ? '#ff716c' : theme.primary};
+    box-shadow: 0 0 0 2px ${({ theme, hasError }) => hasError ? 'rgba(255, 113, 108, 0.2)' : 'rgba(133, 173, 255, 0.2)'};
   }
 `;
 
 const SubmitButton = styled.button`
-  background-color: ${({ theme }) => theme.primary};
-  color: white;
+  background: linear-gradient(135deg, ${({ theme }) => theme.primaryDim} 0%, ${({ theme }) => theme.primary} 100%);
+  color: ${({ theme }) => theme.onPrimaryFixed};
   padding: 0.75rem 1.5rem;
   border: none;
-  border-radius: 8px;
+  border-radius: 0.75rem;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
@@ -328,17 +328,13 @@ const SubmitButton = styled.button`
   overflow: hidden;
 
   &:hover {
-    transform: translateY(-2px);
-    box-shadow: 
-      0 8px 25px ${({ theme }) => `${theme.primary}66`},
-      0 0 0 2px ${({ theme }) => theme.primary};
+    transform: scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
   }
 
   &:active {
-    transform: translateY(0);
-    box-shadow: 
-      0 4px 12px ${({ theme }) => `${theme.primary}66`},
-      0 0 0 2px ${({ theme }) => theme.primary};
+    transform: scale(0.98);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
   }
 `;
 

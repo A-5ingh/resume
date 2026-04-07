@@ -181,18 +181,18 @@ const Nav = styled.nav`
   justify-content: space-between;
   width: 100%;
   max-width: 1200px;
-  background: ${({ theme }) => theme.backgroundSecondary}CC;
+  background: ${({ theme }) => theme.surfaceContainer}CC;
   backdrop-filter: blur(10px);
   padding: 0.75rem 1.5rem;
   border-radius: 1rem;
-  border: 1px solid ${({ theme }) => theme.border};
-  box-shadow: ${({ theme }) => theme.shadow};
+  border: 1px solid ${({ theme }) => theme.outline};
+  box-shadow: ${({ theme }) => rgba(0, 0, 0, 0.4)};
 `;
 
 const Logo = styled.a`
   font-size: 1.5rem;
   font-weight: 700;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   text-decoration: none;
   font-family: 'Outfit', sans-serif;
 `;
@@ -207,7 +207,7 @@ const DesktopMenu = styled.div`
 `;
 
 const NavLink = styled.a<{ $isActive?: boolean }>`
-  color: ${({ theme, $isActive }) => ($isActive ? theme.primary : theme.textSecondary)};
+  color: ${({ theme, $isActive }) => ($isActive ? theme.primary : theme.onSurfaceVariant)};
   text-decoration: none;
   font-weight: 500;
   transition: color 0.2s ease;
@@ -230,7 +230,7 @@ const NavLink = styled.a<{ $isActive?: boolean }>`
 `;
 
 const ResumeLink = styled.a`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   text-decoration: none;
   font-weight: 500;
   transition: color 0.2s ease;
@@ -268,7 +268,7 @@ const Actions = styled.div`
 const IconButton = styled(motion.button)`
   background: transparent;
   border: none;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   cursor: pointer;
   padding: 8px;
   border-radius: 50%;
@@ -278,7 +278,7 @@ const IconButton = styled(motion.button)`
   transition: background 0.3s ease;
 
   &:hover {
-    background: ${({ theme }) => theme.hover};
+    background: ${({ theme }) => theme.surfaceContainerHigh};
   }
 `;
 
@@ -309,21 +309,21 @@ const ExportMenu = styled(motion.div)`
   top: 100%;
   right: 0;
   margin-top: 0.5rem;
-  background: ${({ theme }) => theme.background};
-  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surface};
+  border: 1px solid ${({ theme }) => theme.outline};
   border-radius: 0.5rem;
   padding: 0.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   width: 150px;
-  box-shadow: ${({ theme }) => theme.shadow};
+  box-shadow: ${({ theme }) => rgba(0, 0, 0, 0.4)};
 `;
 
 const ExportOption = styled.button`
   background: transparent;
   border: none;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   padding: 0.5rem;
   text-align: left;
   cursor: pointer;
@@ -331,7 +331,7 @@ const ExportOption = styled.button`
   transition: background 0.2s ease;
 
   &:hover {
-    background: ${({ theme }) => theme.hover};
+    background: ${({ theme }) => theme.surfaceContainerHigh};
   }
 `;
 
@@ -339,7 +339,7 @@ const MobileMenuButton = styled.button`
   display: none;
   background: transparent;
   border: none;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   cursor: pointer;
 
   @media (max-width: 768px) {
@@ -363,7 +363,7 @@ const MobileMenu = styled(motion.div)`
   right: 0;
   bottom: 0;
   width: 300px;
-  background: ${({ theme }) => theme.background};
+  background: ${({ theme }) => theme.surface};
   padding: 2rem;
   display: flex;
   flex-direction: column;
@@ -375,7 +375,7 @@ const CloseButton = styled.button`
   align-self: flex-end;
   background: transparent;
   border: none;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   cursor: pointer;
 `;
 
@@ -388,14 +388,14 @@ const MobileLinks = styled.div`
 const MobileLink = styled.a<{ $isActive?: boolean }>`
   font-size: 1.25rem;
   font-weight: 500;
-  color: ${({ theme, $isActive }) => $isActive ? theme.primary : theme.text};
+  color: ${({ theme, $isActive }) => $isActive ? theme.primary : theme.onSurface};
   text-decoration: none;
 `;
 
 const MobileResumeLink = styled.a`
   font-size: 1.25rem;
   font-weight: 500;
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   text-decoration: none;
   display: flex;
   align-items: center;

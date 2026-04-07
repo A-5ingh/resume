@@ -81,7 +81,7 @@ const Projects = () => {
 
 const ProjectsSection = styled.section`
   padding: 6rem 2rem;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainerLow};
 `;
 
 const SectionTitle = styled(motion.h2)`
@@ -100,17 +100,17 @@ const Categories = styled.div`
 
 const CategoryButton = styled.button<{ active?: boolean }>`
   padding: 0.75rem 2rem;
-  border-radius: 50px;
-  border: 1px solid ${({ theme, active }) => active ? theme.primary : theme.border};
+  border-radius: 0.75rem;
+  border: 1px solid ${({ theme, active }) => active ? theme.primary : theme.outline};
   background: ${({ theme, active }) => active ? theme.primary : 'transparent'};
-  color: ${({ theme, active }) => active ? 'white' : theme.text};
+  color: ${({ theme, active }) => active ? 'white' : theme.onSurface};
   cursor: pointer;
   transition: all 0.3s ease;
   font-weight: 500;
 
   &:hover {
     transform: translateY(-2px);
-    background: ${({ theme, active }) => active ? theme.primary : theme.border};
+    background: ${({ theme, active }) => active ? theme.primary : theme.outline};
   }
 `;
 
@@ -138,8 +138,8 @@ const ProjectCard = styled(GlassCard)`
   display: flex;
   flex-direction: column;
   height: 100%;
-  background: ${({ theme }) => theme.background};
-  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surfaceContainer};
+  border: none;
 `;
 
 const CardHeader = styled.div`
@@ -158,18 +158,18 @@ const CategoryTag = styled.span`
 `;
 
 const IconWrapper = styled.div`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
 `;
 
 const ProjectTitle = styled.h3`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   font-size: 1.5rem;
   margin-bottom: 1rem;
   font-weight: 600;
 `;
 
 const ProjectDescription = styled.p`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 1rem;
   line-height: 1.6;
   margin-bottom: 2rem;
@@ -190,23 +190,23 @@ const TechStack = styled.div`
 `;
 
 const Tech = styled.span`
-  background: ${({ theme }) => theme.backgroundSecondary};
-  color: ${({ theme }) => theme.textSecondary};
+  background: ${({ theme }) => theme.surfaceContainerLow};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   padding: 0.25rem 0.75rem;
-  border-radius: 12px;
+  border-radius: 0.5rem;
   font-size: 0.8rem;
-  border: 1px solid ${({ theme }) => theme.border};
+  border: none;
 `;
 
 const ProjectLink = styled.a`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   display: flex;
   align-items: center;
   justify-content: center;
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: ${({ theme }) => theme.backgroundSecondary};
+  background: ${({ theme }) => theme.surfaceContainerLow};
   transition: all 0.2s ease;
 
   &:hover {

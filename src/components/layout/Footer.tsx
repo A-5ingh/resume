@@ -19,8 +19,8 @@ const Footer = () => {
 
 const FooterWrapper = styled.footer`
   padding: 2rem 0;
-  background-color: ${({ theme }) => theme.backgroundSecondary};
-  border-top: 1px solid ${({ theme }) => theme.border};
+  background-color: ${({ theme }) => theme.surfaceContainer};
+  border-top: 1px solid ${({ theme }) => theme.outline};
 
   @media print {
     display: none;
@@ -35,12 +35,12 @@ const FooterContent = styled.div`
 `;
 
 const Copyright = styled.p`
-  color: ${({ theme }) => theme.text};
+  color: ${({ theme }) => theme.onSurface};
   margin-bottom: 0.5rem;
 `;
 
 const FooterText = styled.p`
-  color: ${({ theme }) => theme.textSecondary};
+  color: ${({ theme }) => theme.onSurfaceVariant};
   font-size: 0.9rem;
 `;
 
